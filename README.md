@@ -63,7 +63,6 @@ The application offers a clean, modern, and responsive interface that ensures an
 
 ### 🏠 Home Page
 
-> Add screenshot here
 
 ```md
 
@@ -75,25 +74,28 @@ The application offers a clean, modern, and responsive interface that ensures an
 ### 🔎 Photographer Search
 
 ```md
-<img width="1364" height="657" alt="Screenshot From 2026-07-24 08-52-57" src="https://github.com/user-attachments/assets/e342a836-67a3-4854-b3a5-a86551b858d3" />
+```
+<img width="1364" height="657" alt="Screenshot From 2026-07-24 08-52-57" src="https://github.com/user-attachments/assets/abeb428d-40c4-4ca6-be66-345022de9cb6" />
 
 ```
 
 ---
+```
 
 ### 👤 Photographer Profile
 
 ```md
+```
 <img width="1364" height="657" alt="Screenshot From 2026-07-24 08-51-38" src="https://github.com/user-attachments/assets/9de77362-f5cc-48a0-a919-03dc68c5b756" />
 
 ```
 
 ---
-
+```
 ### 📝 Photographer Onboarding
 
 ```md
-
+```
 <img width="1364" height="657" alt="Screenshot From 2026-07-24 08-52-57" src="https://github.com/user-attachments/assets/830847bf-e27a-494a-b8fe-04cf5e53e031" />
 
 
@@ -102,14 +104,17 @@ The application offers a clean, modern, and responsive interface that ensures an
 ### 🛠️ Technologies Used
 
 ```md
+```
 <img width="945" height="531" alt="Screenshot From 2026-07-24 08-47-55" src="https://github.com/user-attachments/assets/65f1f7c4-3958-4e9e-b670-0bf325001d26" />
 
 ```
 
 ---
+```
 
 ## 📂 Project Structure
 
+```
 ```
 ShutterFind
 │
@@ -129,13 +134,13 @@ ShutterFind
 ```
 
 ---
-
+```
 ## ⚙️ Installation
 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/shutterfind.git
+git clone https://github.com/hmntsec/shutterfind.git
 ```
 
 ### Go to the Project Folder
@@ -193,7 +198,7 @@ npm start
 - 🔐 Cybersecurity Enthusiast
 - 💻 Full Stack Developer
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/hmntsec
 
 ---
 
